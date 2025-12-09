@@ -140,7 +140,7 @@ export default function Hero() {
           quality. Lock your Remote Stations today!
         </AnimatedText>
 
-        <button className="mt-8 flex items-center gap-2 border border-[#FF6600] text-[#FF6600] font-semibold rounded-full px-6 py-3 hover:bg-[#FF6600] hover:text-white transition cursor-pointer">
+        <button onClick={() => router.push("/contact")} className="mt-8 flex items-center gap-2 border border-[#FF6600] text-[#FF6600] font-semibold rounded-full px-6 py-3 hover:bg-[#FF6600] hover:text-white transition cursor-pointer">
           <Wifi className="w-5 h-5 -rotate-30" />
           CREATE YOUR REMOTE STATION
         </button>

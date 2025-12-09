@@ -3,6 +3,7 @@
 import { useState, type FormEvent, type ChangeEvent } from "react";
 import { AnimatePresence } from "framer-motion";
 import { ChevronDown } from "lucide-react";
+import { useRouter } from "next/navigation";
 
 interface FormData {
   name: string;
@@ -16,18 +17,18 @@ interface FormData {
 }
 
 export default function ContactForm() {
+  const router = useRouter();
+  const today = new Date().toISOString().split("T")[0];
+
   const [formData, setFormData] = useState<FormData>({
     name: "",
     phoneNumber: "",
     email: "",
     message: "",
-    slots: [
-      { date: "", time: "" },
-      { date: "", time: "" },
-      { date: "", time: "" },
-    ],
+    slots: [{ date: today, time: "" }],
   });
 
+  const [visibleSlotsCount, setVisibleSlotsCount] = useState(1);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<
     "idle" | "success" | "error"
@@ -90,7 +91,16 @@ export default function ContactForm() {
   };
 
   const timeSlots = generateTimeSlots();
-  const today = new Date().toISOString().split("T")[0];
+
+  const handleAddSlot = () => {
+    if (visibleSlotsCount < 3) {
+      setVisibleSlotsCount((prev) => prev + 1);
+      setFormData((prev) => ({
+        ...prev,
+        slots: [...prev.slots, { date: "", time: "" }],
+      }));
+    }
+  };
 
   const validateForm = (): boolean => {
     const errors: {
@@ -178,14 +188,14 @@ export default function ContactForm() {
           phoneNumber: "",
           email: "",
           message: "",
-          slots: [
-            { date: "", time: "" },
-            { date: "", time: "" },
-            { date: "", time: "" },
-          ],
+          slots: [{ date: today, time: "" }],
         });
+        setVisibleSlotsCount(1);
 
-        setTimeout(() => setSubmitStatus("idle"), 3000);
+        // Redirect to thank you page after a short delay
+        setTimeout(() => {
+          router.push("/thankyou");
+        }, 1000);
       } else {
         setSubmitStatus("error");
         setTimeout(() => setSubmitStatus("idle"), 3000);
@@ -263,7 +273,7 @@ export default function ContactForm() {
         )}
       </div>
 
-      {formData.slots.map((slot, index) => (
+      {formData.slots.slice(0, visibleSlotsCount).map((slot, index) => (
         <div key={index}>
           <label className="block text-sm font-medium text-gray-700 mb-2">
             Select Slot {index === 0 && <span className="text-red-500">*</span>}
@@ -301,6 +311,17 @@ export default function ContactForm() {
           </div>
         </div>
       ))}
+      {visibleSlotsCount < 3 && (
+        <div className="flex justify-end">
+          <button
+            type="button"
+            onClick={handleAddSlot}
+            className="px-2 py-1 border-2 cursor-pointer border-[#FF6600] text-[#FF6600]   rounded-full hover:bg-[#FF6600] hover:text-white transition-colors"
+          >
+            + Add Another Slot
+          </button>
+        </div>
+      )}
       {validationErrors.slots && (
         <p className="text-red-500 text-sm mt-1">{validationErrors.slots}</p>
       )}
@@ -326,17 +347,6 @@ export default function ContactForm() {
       >
         {isSubmitting ? "Sending..." : "Send Message"}
       </button>
-
-      <AnimatePresence>
-        {submitStatus === "success" && (
-          <p className="text-green-600 text-center">
-            Message sent successfully!
-          </p>
-        )}
-        {submitStatus === "error" && (
-          <p className="text-red-600 text-center">Failed. Please try again.</p>
-        )}
-      </AnimatePresence>
     </form>
   );
 }

@@ -141,6 +141,12 @@ const reasons: Reason[] = [
       "Our talent works full-time from our offices to ensure focus, productivity, and consistent quality.",
   },
   {
+    title: "No Shadowing Policy",
+    icon: "/assets/choose/chose10.svg",
+    description:
+      "We don’t believe in shadowing models, our experts take direct ownership of their work from day one.",
+  },
+  {
     title: "Squad Lead Supervision",
     icon: "/assets/choose/chose2.svg",
     description:
@@ -188,10 +194,5 @@ const reasons: Reason[] = [
     description:
       "We grow with our clients, unlocking team growth rewards, long-term discounts, and priority onboarding.",
   },
-  {
-    title: "No Shadowing Policy",
-    icon: "/assets/choose/chose10.svg",
-    description:
-      "We don’t believe in shadowing models, our experts take direct ownership of their work from day one.",
-  },
+ 
 ];

@@ -1,9 +1,9 @@
-"use client"
+"use client";
 import Link from "next/link";
 import Image from "next/image";
 import { useRouter, usePathname } from "next/navigation";
 export default function Footer() {
-    const router = useRouter();
+  const router = useRouter();
   const pathname = usePathname();
 
   const handleScroll = (id: string) => {
@@ -19,20 +19,18 @@ export default function Footer() {
   };
 
   return (
-    
     <footer>
       <div className="bg-[#1C180D] text-white">
-        <div className="grid grid-cols-1 md:grid-cols-4  py-16 gap-12 md:w-[94%] sm:w-[94%] w-[94%] mx-auto max-w-[1600px] mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-4  py-16 gap-12 md:w-[94%] sm:w-[94%] w-[94%] mx-auto max-w-[1600px]">
           <div className="flex flex-col">
             <Link href="/">
-            <Image
-              src="/assets/logo/logo.svg"
-              alt="logo"
-              width={150}
-              height={150}
-              className="rounded-md cursor-pointer"
-
-            />
+              <Image
+                src="/assets/logo/logo.svg"
+                alt="logo"
+                width={150}
+                height={150}
+                className="rounded-md cursor-pointer"
+              />
             </Link>
           </div>
           <div>
@@ -46,7 +44,7 @@ export default function Footer() {
                   Competancies
                 </Link>
               </li>
-                <li>
+              <li>
                 <button
                   onClick={() => handleScroll("why-choose-us")}
                   className="text-sm hover:text-white transition-colors text-left cursor-pointer"
@@ -59,7 +57,6 @@ export default function Footer() {
           <div>
             <h3 className="text-md font-semibold mb-4">Explore Links</h3>
             <ul className="space-y-3">
-             
               <li>
                 <Link
                   href="/team"
@@ -84,10 +81,10 @@ export default function Footer() {
                 href="mailto:support@fusionkosherphone.com"
                 className="hover:text-white transition-colors break-all text-sm "
               >
-                support@fusionkosherphone.com
+                contact@remotestations.com
               </Link>
             </div>
-            <div className="flex items-start gap-3">
+            {/* <div className="flex items-start gap-3">
               <Image
                 src="/assets/footer/viber.svg"
                 alt="logo"
@@ -102,7 +99,7 @@ export default function Footer() {
               >
                 +1 (212) 555-7890
               </Link>
-            </div>
+            </div> */}
             <div className="flex items-start gap-3">
               <Image
                 src="/assets/footer/location.svg"
@@ -113,7 +110,9 @@ export default function Footer() {
               />
 
               <p className=" text-sm ">
-                123 Main Street, Brooklyn, NY 11219
+                Plot 33-40, Greens, Civic Center, Remote Station 2nd Floor,
+                South Side, Gulberg Empire, Executive Block Gulberg, Islamabad,
+                44000
               </p>
             </div>
 
@@ -126,10 +125,8 @@ export default function Footer() {
                 className="rounded-md"
               />
 
-              <div className="text-sm space-y-1 text-sm ">
-                <p>• Monday – Thursday: 10:00 am – 7:00 pm</p>
-                <p>• Friday: 10:00 am – 3:00 pm</p>
-                <p>• Saturday & Sunday: Closed</p>
+              <div className="text-sm space-y-1 ">
+                <p>Mon- Fri: 9:00 AM - 6:00 PM (CET)</p>
               </div>
             </div>
           </div>
@@ -152,7 +149,6 @@ export default function Footer() {
                   height={30}
                   className="rounded-md"
                 />
-
               </Link>
               <Link
                 href="#"
@@ -166,10 +162,9 @@ export default function Footer() {
                   height={30}
                   className="rounded-md"
                 />
-
               </Link>
               <Link
-                href="#"
+                href="https://www.linkedin.com/company/remotestations/"
                 className="w-10 h-10  bg-opacity-20 rounded flex items-center justify-center hover:bg-opacity-30 transition-all"
                 aria-label="LinkedIn"
               >
@@ -180,7 +175,6 @@ export default function Footer() {
                   height={30}
                   className="rounded-md"
                 />
-
               </Link>
             </div>
           </div>

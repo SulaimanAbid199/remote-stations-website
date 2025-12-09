@@ -38,7 +38,7 @@ const TalentCategories = () => {
       },
     },
     {
-      name: "FireFoxs",
+      name: "FireFoks",
       features: {
         "Work From Office": true,
         "Same Time Zone": true,
@@ -97,7 +97,7 @@ const TalentCategories = () => {
                 {categories.map((category) => (
                   <th
                     key={category.name}
-                    className="px-6 py-4 text-center text-sm font-semibold text-[#434343] border-l border-[#E6E9F5]"
+                    className="px-6 py-4 text-center text-base font-semibold text-[#292929] border-l border-[#E6E9F5]"
                   >
                     {category.name}
                   </th>
@@ -113,7 +113,7 @@ const TalentCategories = () => {
                     idx % 2 === 0 ? "bg-card" : "bg-background"
                   } hover:bg-muted/50 transition-colors`}
                 >
-                  <td className="px-6 py-4 text-[#767676] text-xs">
+                  <td className="px-6 py-4 text-[#263238] font-medium text-center text-sm">
                     {feature.name}
                   </td>
 
