@@ -33,7 +33,7 @@ export const teamMembers: TeamMember[] = [
     name: "Umar Aziz",
     position: "Squad Leader of Backend",
     image: "/assets/team/member1.svg",
-    cover: "/assets/team/m1D.svg",
+    cover: "/assets/team/.svg",
     slug: "umar-aziz",
 
     skills: [
@@ -222,7 +222,7 @@ export const teamMembers: TeamMember[] = [
     name: "Abdul Basit Javed",
     position: "Squad Leader of DevOps",
     image: "/assets/team/member2.svg",
-    cover: "/assets/team/m2D.svg",
+    cover: "/assets/team/abduldevopspic.svg",
     slug: "abdul-basit-javed",
 
     skills: [
@@ -350,7 +350,7 @@ export const teamMembers: TeamMember[] = [
     name: "Rana Faizan Ahmad",
     position: "Squad Leader of UI/UX",
     image: "/assets/team/member3.svg",
-    cover: "/assets/team/m3D.svg",
+    cover: "/assets/team/faizanpicuiux.svg",
     slug: "rana-faizan-ahmad",
 
     skills: [
@@ -606,7 +606,7 @@ export const teamMembers: TeamMember[] = [
     name: "Aqeel Javed",
     position: "Squad Leader of Frontend",
     image: "/assets/team/member5.svg",
-    cover: "/assets/team/m5D.svg",
+    cover: "/assets/team/aqeelfrontendpic.svg",
     slug: "aqeel-javed",
 
     skills: [

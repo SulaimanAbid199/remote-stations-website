@@ -25,7 +25,7 @@ const talents: Talent[] = [
     projects: "50+",
     experience: "10 Yr",
     rating: 5,
-    image: "/assets/home/hero1.svg",
+    image: "/assets/team/FaizanUIUX.svg",
     slug: "rana-faizan-ahmad",
   },
   {
@@ -34,7 +34,7 @@ const talents: Talent[] = [
     projects: "30+",
     experience: "15 Yr",
     rating: 5,
-    image: "/assets/home/hero2.svg",
+    image: "/assets/team/UmerSaleemQA.svg",
     slug: "umer-saleem",
   },
   {
@@ -43,7 +43,7 @@ const talents: Talent[] = [
     projects: "35+",
     experience: "15 Yr",
     rating: 5,
-    image: "/assets/home/hero3.svg",
+    image: "/assets/team/AqeelFrontend.svg",
     slug: "aqeel-javed",
   },
   {
@@ -52,7 +52,16 @@ const talents: Talent[] = [
     projects: "25+",
     experience: "25 Yr",
     rating: 5,
-    image: "/assets/home/hero4.svg",
+    image: "/assets/team/AbdulBasitDevops.svg",
+    slug: "abdul-basit-javed",
+  },
+  {
+    name: "Hassan Hammoud",
+    role: "Head of AI",
+    projects: "25+",
+    experience: "25 Yr",
+    rating: 5,
+    image: "/assets/team/HassanHammoudAI.svg",
     slug: "abdul-basit-javed",
   },
 ];
