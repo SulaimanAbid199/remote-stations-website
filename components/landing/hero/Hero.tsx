@@ -68,7 +68,7 @@ const talents: Talent[] = [
     name: "Hassan Hammoud",
     role: "Head of AI",
     projects: "25+",
-    experience: "10 Yr",
+    experience: "5 Yr",
     rating: 5,
     image: "/assets/team/HassanHammoudAI.svg",
     slug: "hassan-hammoud",

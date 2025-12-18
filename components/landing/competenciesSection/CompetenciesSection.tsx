@@ -22,69 +22,158 @@ const competencies: CompetencyCard[] = [
   {
     id: "1",
     title: "AI & Data Science",
-    description:"Building intelligent, data-driven solutions that transform complex information into actionable insights and seamless user experiences.",
+    description:
+      "Building intelligent, data-driven solutions that transform complex information into actionable insights and seamless user experiences.",
     image: "/assets/Competencies/compet1.svg",
     memberImage: "/assets/team/member4.svg",
     name: "Hassan Hammoud",
-    domains: ["Fintech", "Telecom", "ERP"],
-    technologies:["Html5", "CSS3", "Javascript", "React js", "Angular", "Typescript", "Webpack"],
+    domains: ["Fintech", "MLOps", "Deep Learning", "Agentic AI"],
+    technologies: [
+      "Langchain",
+      "Fast API",
+      "Flask",
+      "Generative AI",
+      "LLM",
+      "PyTorch",
+      "Tensor Flow",
+      "Python",
+    ],
     slug: "hassan-hammoud",
   },
   {
     id: "2",
     title: "Frontend",
-    description:"Crafting responsive, user-friendly interfaces that deliver seamless experiences across all devices.",
+    description:
+      "Crafting responsive, user-friendly interfaces that deliver seamless experiences across all devices.",
     image: "/assets/Competencies/compet2.svg",
     memberImage: "/assets/team/member5.svg",
     name: "Aqeel Javed",
-    domains: ["Fintech", "Telecom", "E-commerce", "Health", "CRM", "CMS", "Energy", "Defense"],
-    technologies:["Html5", "CSS3", "Javascript", "React js", "Angular", "Typescript", "Webpack"],
+    domains: [
+      "Fintech",
+      "Telecom",
+      "E-commerce",
+      "Health",
+      "CRM",
+      "CMS",
+      "Energy",
+      "Defense",
+    ],
+    technologies: [
+      "Html5",
+      "CSS3",
+      "Javascript",
+      "React js",
+      "Angular",
+      "Typescript",
+      "Webpack",
+    ],
     slug: "aqeel-javed",
   },
   {
     id: "3",
     title: "Backend",
-    description:"Building robust and scalable server-side systems to power your applications securely and efficiently.",
+    description:
+      "Building robust and scalable server-side systems to power your applications securely and efficiently.",
     image: "/assets/Competencies/compet3.jpeg",
     memberImage: "/assets/team/member1.svg",
     name: "Umar Aziz",
     domains: ["Telco", "Fintech", "ERP"],
-    technologies:["Java", "Springboot", "MicroServices", "Docker", "Kafka", "Kubernetes","ELK stack","Oracle","MariaDB","MySql"],
+    technologies: [
+      "Java",
+      "Springboot",
+      "MicroServices",
+      "Docker",
+      "Kafka",
+      "Kubernetes",
+      "ELK stack",
+      "Oracle",
+      "MariaDB",
+      "MySql",
+    ],
     slug: "umar-aziz",
   },
   {
     id: "4",
     title: "UI/UX",
-    description:"Crafting intuitive, user-centered designs that elevate experiences, foster engagement, and bring ideas to life.",
+    description:
+      "Crafting intuitive, user-centered designs that elevate experiences, foster engagement, and bring ideas to life.",
     image: "/assets/Competencies/compet4.svg",
     memberImage: "/assets/team/member3.svg",
     name: "Rana Faizan Ahmad",
     domains: ["Fintech", "Gaming", "E-commerce"],
-    technologies:["Adobe Creative Suite", "Figma", "Blender", "UI/UX prototyping","Vector/Raster graphics","Animation", "3D modeling", "Web design","Affinity apps","Canva","CorelDRAW","Sketch","Cinema 4D"],
+    technologies: [
+      "Adobe Creative Suite",
+      "Figma",
+      "Blender",
+      "UI/UX prototyping",
+      "Vector/Raster graphics",
+      "Animation",
+      "3D modeling",
+      "Web design",
+      "Affinity apps",
+      "Canva",
+      "CorelDRAW",
+      "Sketch",
+      "Cinema 4D",
+    ],
     slug: "rana-faizan-ahmad",
   },
   {
     id: "5",
     title: "Project Excellence",
-    description:"Delivering flawless, data-driven products through rigorous testing and structured project management, from initial concept to successful completion.",
+    description:
+      "Delivering flawless, data-driven products through rigorous testing and structured project management, from initial concept to successful completion.",
     image: "/assets/Competencies/compet5.svg",
     memberImage: "/assets/team/member4.svg",
     name: "Umar Saleem",
-    domains: ["Fintech", "Telecom", "E-commerce", "Health","CRM","Education","ERPs","Fashion","Gaming"],
-    technologies:["Selenium", "JUnit/TestNG", "Cypress", "Appium","Postman","SoapUI", "Jmeter"],
-    slug: "umar-saleem",
+    domains: [
+      "Fintech",
+      "Telecom",
+      "E-commerce",
+      "Health",
+      "CRM",
+      "Education",
+      "ERPs",
+      "Fashion",
+      "Gaming",
+    ],
+    technologies: [
+      "Selenium",
+      "JUnit/TestNG",
+      "Cypress",
+      "Appium",
+      "Postman",
+      "SoapUI",
+      "Jmeter",
+    ],
+    slug: "umer-saleem",
   },
   {
     id: "6",
     title: "DevOps",
-    description:"Streamlining development and operations for faster deployments, better collaboration, and continuous integration.",
+    description:
+      "Streamlining development and operations for faster deployments, better collaboration, and continuous integration.",
     image: "/assets/Competencies/compet6.svg",
     memberImage: "/assets/team/member2.svg",
     name: "Abdul Basit Javed",
     domains: ["Azure", "AWS", "Hetzner", "Digital Ocean", "GCP"],
-    technologies:["Docker", "Docker Compose", "Stack Deployment", " Kubernetes (K8s)","Rancher","Portainer", "GitHub Actions","GitLab","Azure DevOps","Jenkins","CircleCI","Loopers","VMware","Virtual box"],
+    technologies: [
+      "Docker",
+      "Docker Compose",
+      "Stack Deployment",
+      " Kubernetes (K8s)",
+      "Rancher",
+      "Portainer",
+      "GitHub Actions",
+      "GitLab",
+      "Azure DevOps",
+      "Jenkins",
+      "CircleCI",
+      "Loopers",
+      "VMware",
+      "Virtual box",
+    ],
     slug: "abdul-basit-javed",
-
   },
 ];
 
@@ -178,10 +267,11 @@ function CompetencyCardHover({
             className={`
                   absolute inset-0 bg-[#0F0E0E] text-white rounded-3xl p-8 flex flex-col
                   transition-all duration-[750ms]
-                  ${hover
-                ? "opacity-100 translate-y-0"
-                : "opacity-0 translate-y-6"
-              }
+                  ${
+                    hover
+                      ? "opacity-100 translate-y-0"
+                      : "opacity-0 translate-y-6"
+                  }
                 `}
             style={{
               transitionTimingFunction: "cubic-bezier(0.25, 0.1, 0.25, 1)",
@@ -212,10 +302,11 @@ function CompetencyCardHover({
                 <h3
                   className={`
                         text-xl font-bold transition-all duration-[700ms]
-                        ${hover
-                      ? "opacity-100 translate-y-0"
-                      : "opacity-0 translate-y-3"
-                    }
+                        ${
+                          hover
+                            ? "opacity-100 translate-y-0"
+                            : "opacity-0 translate-y-3"
+                        }
                       `}
                 >
                   {competency.name}
@@ -224,10 +315,11 @@ function CompetencyCardHover({
                 <p
                   className={`
                         text-sm text-gray-300 transition-all duration-[700ms] delay-75
-                        ${hover
-                      ? "opacity-100 translate-y-0"
-                      : "opacity-0 translate-y-2"
-                    }
+                        ${
+                          hover
+                            ? "opacity-100 translate-y-0"
+                            : "opacity-0 translate-y-2"
+                        }
                       `}
                 >
                   {competency.title}
@@ -238,10 +330,11 @@ function CompetencyCardHover({
             <div
               className={`
                     grid grid-cols-2 mt-6 mb-4 transition-all duration-[750ms] delay-100
-                    ${hover
-                  ? "opacity-100 translate-y-0"
-                  : "opacity-0 translate-y-2"
-                }
+                    ${
+                      hover
+                        ? "opacity-100 translate-y-0"
+                        : "opacity-0 translate-y-2"
+                    }
                   `}
             >
               <div>
@@ -259,10 +352,11 @@ function CompetencyCardHover({
             <div
               className={`
                     mb-4 transition-all duration-[750ms] delay-150
-                    ${hover
-                  ? "opacity-100 translate-y-0"
-                  : "opacity-0 translate-y-2"
-                }
+                    ${
+                      hover
+                        ? "opacity-100 translate-y-0"
+                        : "opacity-0 translate-y-2"
+                    }
                   `}
             >
               <h4 className="font-semibold">Domains</h4>
@@ -276,10 +370,11 @@ function CompetencyCardHover({
             <div
               className={`
                     transition-all duration-[750ms] delay-200
-                    ${hover
-                  ? "opacity-100 translate-y-0"
-                  : "opacity-0 translate-y-2"
-                }
+                    ${
+                      hover
+                        ? "opacity-100 translate-y-0"
+                        : "opacity-0 translate-y-2"
+                    }
                   `}
             >
               <h4 className="font-semibold">Tools & Technologies</h4>

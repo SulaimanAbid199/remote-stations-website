@@ -16,7 +16,7 @@ const steps = [
   },
   {
     id: 2,
-    title: "Work With Hand",
+    title: "Work With Hand-Selected Talent",
     content:
       "Share your project details with one of our industry experts. A dedicated professional from our team will work with you to understand your goals, technical needs, and team dynamics.",
     image: "/assets/create/create.svg",
