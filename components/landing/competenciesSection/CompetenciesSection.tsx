@@ -15,74 +15,76 @@ interface CompetencyCard {
   name: string;
   slug: string;
   domains: string[];
+  technologies: string[];
 }
 
 const competencies: CompetencyCard[] = [
   {
     id: "1",
     title: "AI & Data Science",
-    description:
-      "Building intelligent, data-driven solutions that transform complex information into actionable insights and seamless user experiences.",
+    description:"Building intelligent, data-driven solutions that transform complex information into actionable insights and seamless user experiences.",
     image: "/assets/Competencies/compet1.svg",
     memberImage: "/assets/team/member4.svg",
-    name: "Umar Aziz",
+    name: "Hassan Hammoud",
     domains: ["Fintech", "Telecom", "ERP"],
-    slug: "umar-aziz",
+    technologies:["Html5", "CSS3", "Javascript", "React js", "Angular", "Typescript", "Webpack"],
+    slug: "hassan-hammoud",
   },
   {
     id: "2",
     title: "Frontend",
-    description:
-      "Crafting responsive, user-friendly interfaces that deliver seamless experiences across all devices.",
+    description:"Crafting responsive, user-friendly interfaces that deliver seamless experiences across all devices.",
     image: "/assets/Competencies/compet2.svg",
-    memberImage: "/assets/team/member6.svg",
-    name: "Abdul Basit Javed",
-    domains: ["Azure", "AWS", "GCP", "Hetzner", "Digital Ocean"],
-    slug: "abdul-basit-javed",
+    memberImage: "/assets/team/member5.svg",
+    name: "Aqeel Javed",
+    domains: ["Fintech", "Telecom", "E-commerce", "Health", "CRM", "CMS", "Energy", "Defense"],
+    technologies:["Html5", "CSS3", "Javascript", "React js", "Angular", "Typescript", "Webpack"],
+    slug: "aqeel-javed",
   },
   {
     id: "3",
     title: "Backend",
-    description:
-      "Building robust and scalable server-side systems to power your applications securely and efficiently.",
+    description:"Building robust and scalable server-side systems to power your applications securely and efficiently.",
     image: "/assets/Competencies/compet3.jpeg",
     memberImage: "/assets/team/member1.svg",
-    name: "Rana Faizan Ahmad",
-    domains: ["Azure", "AWS", "GCP", "Hetzner", "Digital Ocean"],
-    slug: "rana-faizan-ahmad",
+    name: "Umar Aziz",
+    domains: ["Telco", "Fintech", "ERP"],
+    technologies:["Java", "Springboot", "MicroServices", "Docker", "Kafka", "Kubernetes","ELK stack","Oracle","MariaDB","MySql"],
+    slug: "umar-aziz",
   },
   {
     id: "4",
-    title: "UI UX",
-    description:
-      "Crafting intuitive, user-centered designs that elevate experiences, foster engagement, and bring ideas to life.",
+    title: "UI/UX",
+    description:"Crafting intuitive, user-centered designs that elevate experiences, foster engagement, and bring ideas to life.",
     image: "/assets/Competencies/compet4.svg",
     memberImage: "/assets/team/member3.svg",
-    name: "Umer Saleem",
-    domains: ["Azure", "AWS", "GCP", "Hetzner", "Digital Ocean"],
-    slug: "umer-saleem",
+    name: "Rana Faizan Ahmad",
+    domains: ["Fintech", "Gaming", "E-commerce"],
+    technologies:["Adobe Creative Suite", "Figma", "Blender", "UI/UX prototyping","Vector/Raster graphics","Animation", "3D modeling", "Web design","Affinity apps","Canva","CorelDRAW","Sketch","Cinema 4D"],
+    slug: "rana-faizan-ahmad",
   },
   {
     id: "5",
     title: "Project Excellence",
-    description:
-      "Delivering flawless, data-driven products through rigorous testing and structured project management, from initial concept to successful completion.",
+    description:"Delivering flawless, data-driven products through rigorous testing and structured project management, from initial concept to successful completion.",
     image: "/assets/Competencies/compet5.svg",
-    memberImage: "/assets/team/member1.svg",
-    name: "Aqeel Javed",
-    domains: ["Azure", "AWS", "GCP", "Hetzner", "Digital Ocean"],
-    slug: "aqeel-javed",
+    memberImage: "/assets/team/member4.svg",
+    name: "Umar Saleem",
+    domains: ["Fintech", "Telecom", "E-commerce", "Health","CRM","Education","ERPs","Fashion","Gaming"],
+    technologies:["Selenium", "JUnit/TestNG", "Cypress", "Appium","Postman","SoapUI", "Jmeter"],
+    slug: "umar-saleem",
   },
   {
     id: "6",
     title: "DevOps",
-    description:
-      "Streamlining development and operations for faster deployments, better collaboration, and continuous integration.",
+    description:"Streamlining development and operations for faster deployments, better collaboration, and continuous integration.",
     image: "/assets/Competencies/compet6.svg",
     memberImage: "/assets/team/member2.svg",
-    name: "Sara Majid",
-    slug: "sara-majid",
-    domains: ["Azure", "AWS", "GCP", "Hetzner", "Digital Ocean"],
+    name: "Abdul Basit Javed",
+    domains: ["Azure", "AWS", "Hetzner", "Digital Ocean", "GCP"],
+    technologies:["Docker", "Docker Compose", "Stack Deployment", " Kubernetes (K8s)","Rancher","Portainer", "GitHub Actions","GitLab","Azure DevOps","Jenkins","CircleCI","Loopers","VMware","Virtual box"],
+    slug: "abdul-basit-javed",
+
   },
 ];
 
@@ -282,7 +284,7 @@ function CompetencyCardHover({
             >
               <h4 className="font-semibold">Tools & Technologies</h4>
               <p className="text-gray-300 mt-1 text-sm">
-                Selenium, JUnit/TestNG, Cypress, Appium, Postman, SoapUI, Jmeter
+                {competency.technologies.join(", ")}
               </p>
             </div>
           </div>

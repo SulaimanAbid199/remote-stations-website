@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import AnimatedText from "@/components/ui/AnimatedText";
-
+import { useRouter } from "next/navigation";
 interface Category {
   name: string;
   features: Record<string, boolean>;
@@ -14,6 +14,7 @@ interface Feature {
 }
 
 const TalentCategories = () => {
+  const router = useRouter();
   const features: Feature[] = [
     { name: "Work From Office" },
     { name: "Same Time Zone" },
@@ -142,6 +143,14 @@ const TalentCategories = () => {
             </tbody>
           </table>
         </div>
+           <div className="space-y-4 mt-8 flex justify-center">
+              <button
+                onClick={() => router.push("/contact")}
+                className="bg-orange-500 hover:bg-orange-600 text-white text-sm font-semibold rounded-full px-6 py-3 transition cursor-pointer"
+              >
+                Book a Discovery Call
+              </button>
+            </div>
       </div>
   );
 };

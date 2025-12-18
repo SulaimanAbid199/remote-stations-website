@@ -110,11 +110,11 @@ export default function TeamCard({ member }: TeamCardProps) {
             >
               <div>
                 <h4 className="font-semibold">Experience</h4>
-                <p className="text-gray-300 mt-1">15+ Years</p>
+                <p className="text-gray-300 mt-1">{member.totalExperience}+ Years</p>
               </div>
               <div>
                 <h4 className="font-semibold">Projects</h4>
-                <p className="text-gray-300 mt-1">35+</p>
+                <p className="text-gray-300 mt-1">{member.projects}+</p>
               </div>
             </div>
 
@@ -140,7 +140,7 @@ export default function TeamCard({ member }: TeamCardProps) {
             >
               <h4 className="font-semibold">Tools & Technologies</h4>
               <p className="text-gray-300 mt-1 text-sm">
-                Selenium, JUnit/TestNG, Cypress, Appium, Postman, SoapUI, Jmeter
+                {member.skills.join(", ")}
               </p>
             </div>
           </div>

@@ -26,6 +26,7 @@ interface Member {
   image: string;
   cover: string;
   skills: string[];
+  allSkills:string[];
   domains: string[];
   bio: string;
   experience: ExperienceItem[];
@@ -203,7 +204,7 @@ export function Portfolio({ member }: PortfolioProps) {
                   },
                 }}
               >
-                {member.skills.map((skill, idx) => (
+                {member.allSkills.map((skill, idx) => (
                   <motion.span
                     key={idx}
                     className="px-4 py-2 bg-gray-50 border rounded-full border-[#E5E5E5] text-sm text-[#434343]"
