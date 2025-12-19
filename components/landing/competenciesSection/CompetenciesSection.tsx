@@ -25,7 +25,7 @@ const competencies: CompetencyCard[] = [
     description:
       "Building intelligent, data-driven solutions that transform complex information into actionable insights and seamless user experiences.",
     image: "/assets/Competencies/compet1.svg",
-    memberImage: "/assets/team/member4.svg",
+    memberImage: "/assets/team/hassan-hammoud-mugshot.svg",
     name: "Hassan Hammoud",
     domains: ["Fintech", "MLOps", "Deep Learning", "Agentic AI"],
     technologies: [

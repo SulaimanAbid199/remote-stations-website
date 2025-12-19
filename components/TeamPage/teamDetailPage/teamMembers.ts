@@ -35,8 +35,8 @@ export const teamMembers: TeamMember[] = [
     id: "1",
     name: "Hassan Hammoud",
     position: "Squad Leader of AI",
-    image: "/assets/team/member1.svg",
-    cover: "/assets/team/umerazizbackendpic.svg",
+    image: "/assets/team/hassan-hammoud-mugshot.svg",
+    cover: "/assets/team/hassan-hammoud-mugshot-rectangle.svg",
     slug: "hassan-hammoud",
     skills: [
       "Langchain",
